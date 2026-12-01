@@ -1,7 +1,7 @@
 """Entry point for the Git Lab project."""
 
 from greeting import get_greeting
-from calculator import add, subtract, multiply, divide
+from calculator import add, subtract, multiply, divide, power
 from utils import print_line
 
 
@@ -14,6 +14,7 @@ def main():
     print(f"{a} - {b} = {subtract(a, b)}")
     print(f"{a} * {b} = {multiply(a, b)}")
     print(f"{a} / {b} = {divide(a, b)}")
+    print(f"{a} ^ {b} = {power(a, b)}")
 
     print_line()
     print("Program finished.")
